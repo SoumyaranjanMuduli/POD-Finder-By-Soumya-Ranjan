@@ -1,0 +1,9 @@
+{
+  "name": "podfinder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PODFINDER — recruiter vacancy console with OCR.Space-powered vacancy image reading.",
+  "engines": {
+    "node": ">=18.x"
+  }
+}
